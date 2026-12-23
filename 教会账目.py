@@ -3982,7 +3982,7 @@ def say_number(n):
 
 
 def say_money(sen):
-    """7356.51 → 七千三百五十六块五毛一"""
+    """1234.50 → 一千两百三十四块五毛"""
     a, b = divmod(abs(sen), 100)
     t = say_number(a) + "块" if a or not b else ""
     if b:
@@ -6545,7 +6545,7 @@ class App(tk.Tk):
         x.pack(anchor="w")
         for i, (n, z) in enumerate((("标准", 1.0), ("大", 1.15), ("特大", 1.3))):
             Chips(self, x, self.sZ, [n], S(200), "b").grid(row=i, column=0, sticky="w", pady=S(4))
-            tk.Label(x, text="这个月剩下 7,356.51", font=(self.family, round(self.base / self.zoom * z) + 2, "bold"), bg=BG, fg=INK).grid(row=i, column=1, sticky="w", padx=S(20))
+            tk.Label(x, text="这个月剩下 1,234.50", font=(self.family, round(self.base / self.zoom * z) + 2, "bold"), bg=BG, fg=INK).grid(row=i, column=1, sticky="w", padx=S(20))
         for more in ("set_phone", "set_voice"):
             if hasattr(self, more):
                 getattr(self, more)(card, None, wide)

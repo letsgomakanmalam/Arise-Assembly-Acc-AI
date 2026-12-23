@@ -14,6 +14,8 @@ An accounting program for a church treasurer who has never studied accounting. T
 - **Tap instead of type**: pick what the money was for from big groups, pick the day on a calendar, and tap names and words she used before.
 - **写奉献** and **每月固定开销**: offerings, salaries, rent and bills on one page. Same as last month? One tap.
 - **每月报告**: makes an Excel file in the church's own layout, with one page in very big text for the pastor.
+- **给牧师看**: shows one month on a big scroll that fills the screen, easy to read from far away. It can also read the month out loud.
+- **复制到 U 盘**: plug in a USB drive and press one button. Everything is copied and checked.
 - **图表**: she picks graphs by looking at pictures.
 - **付款单**: payment vouchers ready to print.
 - Half-finished work saves itself. Deleted or changed entries can be brought back from 记录.
@@ -32,9 +34,10 @@ Reading photos, listening, speaking and the chat AI all run inside the laptop. A
 
 1. Install Python 3.10 to 3.14 (64-bit) from [python.org](https://www.python.org/downloads/).
 2. Download `教会账目.py` and double-click it.
-3. The first time you read a photo, press **现在安装**. The first time you press **跟我说话**, choose what to download.
+3. To get an icon on the desktop, press **设置**, then **放到桌面**.
+4. The first time you read a photo, press **现在安装**. The first time you press **跟我说话**, choose what to download.
 
-Records are kept in `Documents/教会账目`. To back up, copy that folder to a USB drive.
+Records are kept in `Documents/教会账目`. To back up, press **设置**, then **复制到 U 盘**.
 
 ## Privacy
 

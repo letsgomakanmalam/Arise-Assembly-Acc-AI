@@ -4290,7 +4290,8 @@ def my_addresses():
     except OSError:
         pass
     out = [x for x in dict.fromkeys(out) if not x.startswith(("127.", "169.254.", "0."))]
-    return sorted(out, key=lambda x: (not x.startswith("192.168."), not x.startswith(("10.", "172."))))
+    home = lambda x: x.startswith(("192.168.", "10.")) or bool(re.match(r"172\.(1[6-9]|2\d|3[01])\.", x))
+    return sorted(out, key=lambda x: (not home(x), x != out[0], not x.startswith("192.168.")))      # 真正上网用的那一个排最前面
 
 
 PHONE_PAGE = """<!DOCTYPE html><html lang="zh-Hans"><head><meta charset="utf-8"><title>教会账目 拍照</title>

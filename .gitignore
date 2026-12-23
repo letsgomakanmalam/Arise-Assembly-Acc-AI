@@ -1,0 +1,13 @@
+# Never put real church records in this public repository
+教会账目/
+*.db
+*.xlsx
+*.docx
+*.jpg
+*.png
+!screenshot.png
+*.wav
+*.gguf
+__pycache__/
+.church_accounts*
+出错记录.txt
